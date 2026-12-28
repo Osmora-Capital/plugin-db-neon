@@ -1,0 +1,27 @@
+{
+	"name": "@osmoramails/plugin-db-neon",
+	"version": "1.0.1",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts",
+		"./driver": "./src/driver.ts"
+	},
+	"osmoramails": {
+		"id": "db-neon",
+		"name": "Neon",
+		"description": "Neon and Vercel Postgres over HTTP.",
+		"kind": "database",
+		"driver": "neon",
+		"legacy": true,
+		"requires": [],
+		"osmoramails": ">=0.1.0",
+		"capabilities": [],
+		"repository": "Osmora-Capital/plugin-db-neon"
+	},
+	"dependencies": {
+		"@osmoramails/plugin-sdk": "*",
+		"@neondatabase/serverless": "^1.2.0"
+	},
+	"license": "SEE LICENSE IN LICENSE"
+}
